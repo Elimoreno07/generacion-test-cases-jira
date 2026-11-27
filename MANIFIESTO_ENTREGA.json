@@ -1,0 +1,187 @@
+{
+  "created_utc": "2026-11-26T11:04:03.655596+00:00",
+  "status": "Revision por Informatica; motor corporativo pendiente",
+  "contains_real_functionals_or_sessions": false,
+  "files": [
+    {
+      "path": ".github/workflows/python.yml",
+      "bytes": 469,
+      "sha256": "a30cc54ef0eceff9c8b5965b568df35d793cb84cd6bb0e225b9f1c858dbe7e0f"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 228,
+      "sha256": "8b27b36bc0ec77f721e58b94d3c81e31a398cae67df4d5f7441c688746aff206"
+    },
+    {
+      "path": "Abrir Test Cases QA.pyw",
+      "bytes": 1050,
+      "sha256": "a3501d4a7bfe950c9925debcd0b301a4dd44693539b6ec2104a14a2c01b8fddb"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 68,
+      "sha256": "ac721238f5d70d4653ce368f77b49f8ddbd69677678ff59723dbda7a45bc704f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11739,
+      "sha256": "4ff1b783f07d02f50902cd8c3862332ae005d4b61fda9ae5e5517aac454731e3"
+    },
+    {
+      "path": "docs/ENTREGA_INFORMATICA.md",
+      "bytes": 8855,
+      "sha256": "2f0a7de6816284a5cde5cefe738a11d723dd92320bc8b4991683f60f92bfc94f"
+    },
+    {
+      "path": "docs/PATRON_QA.md",
+      "bytes": 11541,
+      "sha256": "99045c669c5634f257ebd43ee1e757a5e6990bdb36a762ea9601df0a87281adf"
+    },
+    {
+      "path": "docs/VERIFICACION_ENTREGA.md",
+      "bytes": 2457,
+      "sha256": "f7a638e95203fb5e8fc3a8ec7977c69105ab87c2891e41b8999d422d61d5cd13"
+    },
+    {
+      "path": "integraciones/empresa_adapter.py.example",
+      "bytes": 514,
+      "sha256": "cb6747396e729195b3e23c88554071a288fbc5753b717eaf9bd9d3dc4cc5594c"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 1112,
+      "sha256": "2181e81934cc4594b47d484c91535725d0914c4aece63140bc29e7b554b89b0f"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/__init__.py",
+      "bytes": 88,
+      "sha256": "6dac1bf316cfc5252410dd163666fd1de0277327928a427b83efb45b0b1c710b"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/analyzer.py",
+      "bytes": 1799,
+      "sha256": "4844f8c27744647c3ab946df8b04def8dcc8115962092eed3b9e8172e5d151f2"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/cli.py",
+      "bytes": 7299,
+      "sha256": "20a24aa65eaa5263ba2eb0b79bb6bac1f6e3d3140f1f8adbce10f9603ddd3f71"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/corporate_engine.py",
+      "bytes": 8778,
+      "sha256": "c8f44a7e7199d07d75ab0a6b4a283383448073fcb4e26cf930fd6e25a60e6e02"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/demo_project.py",
+      "bytes": 2784,
+      "sha256": "68a55ae04524a88dcb0866bc83325bcc3cf5f3b62eb296dac7f65001161b9c73"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/desktop.py",
+      "bytes": 43640,
+      "sha256": "0608a8d0f6df0eb83661a8a19b73e3e3a0f95cf62d061aa3714c621aac047d8e"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/desktop_core.py",
+      "bytes": 11901,
+      "sha256": "ec22cb723a47cccfb8d70eff1f54f9d765e192b81fdc55936b3a3bd45ec205cd"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/exporters.py",
+      "bytes": 2850,
+      "sha256": "832381ffa4ee1d38959de67ad6aac55b3c86758cb099dcc3c76711999e196687"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/generator.py",
+      "bytes": 10497,
+      "sha256": "8d6dbbff96dbf6939eba81e77373b18843af1d4cc4b92607530e5ce9ad366012"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/jira_browser.py",
+      "bytes": 5234,
+      "sha256": "d2603c970ae84500730073c9e0c765367f725ff533d5e2c04a8e886da4e5d0cd"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/jira_publish.py",
+      "bytes": 11122,
+      "sha256": "d8a74752e295adaad9e811ea953692deadf99328dece154602746c0ee018ab05"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/models.py",
+      "bytes": 837,
+      "sha256": "f6d8278d34ac08dbf35a979b92222a8d6335bc6ba6a8fd3a92bedbfa9c0e2bab"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/pdf_qa_engine.py",
+      "bytes": 10037,
+      "sha256": "3a37dbc97826a798e69eec5abdd2315e2789bf9e11c6aac7a0d56e7c6ee9c73e"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/project_pdf.py",
+      "bytes": 5865,
+      "sha256": "d424d687b40d75716563815100c86c4e89b55e3facd6a7e2e2973358e396c5ea"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/review_exports.py",
+      "bytes": 2114,
+      "sha256": "fc0f288c5b321a534e4e881c05f99196351aa0ba54cac7ac1939edba7482a3fb"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/rules.py",
+      "bytes": 2092,
+      "sha256": "fad2245f11ba200348fbcb9676032805ca99610261352a97e2ddf0580faa12fb"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/source_loaders.py",
+      "bytes": 7383,
+      "sha256": "2f9004f72e4a4c2a9289308808fa55c8ef72170daa9c7de99392c7ea8c6896f3"
+    },
+    {
+      "path": "src/generacion_test_cases_jira/text_utils.py",
+      "bytes": 1608,
+      "sha256": "5308feb901f123d2430fdf567b32bf4e9c29bd9a367f6eede91150f6c9d8bbd5"
+    },
+    {
+      "path": "tests/smoke_it_delivery.py",
+      "bytes": 5686,
+      "sha256": "0f40ac16de07613dbc6fa0bf6b3789d7d7e0b75bb73102234bec7d824e0ae813"
+    },
+    {
+      "path": "tests/test_analyzer.py",
+      "bytes": 1356,
+      "sha256": "9474a0286cbc59855eaf2b8b6e813d86f0a5c2db66c40ad6c4cca47725ed985a"
+    },
+    {
+      "path": "tests/test_cli.py",
+      "bytes": 1155,
+      "sha256": "e5d4749ee455960c52863fc34588339e902b0d13655995afe168e2458a96f668"
+    },
+    {
+      "path": "tests/test_corporate_engine.py",
+      "bytes": 7578,
+      "sha256": "539e9bedf909dd6ea6fac6238dbf662be46f849403b7fde09a9ad72ac81a1559"
+    },
+    {
+      "path": "tests/test_desktop.py",
+      "bytes": 5536,
+      "sha256": "431ae9168c7dafa45bb9861d5b89223440cd0c727cc0e0498132d6564f235311"
+    },
+    {
+      "path": "tests/test_generator.py",
+      "bytes": 4158,
+      "sha256": "cd249e520b3a4c76a722faef9dfb4838ea0e8aa53405c6faa1be6fcbfcaa112c"
+    },
+    {
+      "path": "tests/test_jira_browser.py",
+      "bytes": 1259,
+      "sha256": "72fb4580246b19fcc0c625b69035b8cbbe4434f54b5d65ac87f2bdb01b09f32a"
+    },
+    {
+      "path": "tools/build_it_package.py",
+      "bytes": 3165,
+      "sha256": "eb13837978c7a6d35226f26a26b005935433eb4848aa94bc835291d2a0843453"
+    }
+  ]
+}

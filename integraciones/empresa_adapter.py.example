@@ -1,0 +1,11 @@
+"""Plantilla para Informática: instalar como módulo corporativo de confianza.
+
+No contiene endpoints ni autenticación. No se usa por defecto.
+"""
+
+
+def analizar(solicitud):
+    # Usar únicamente infraestructura autorizada, con timeout y SSO corporativo.
+    # Enviar todas las páginas y respetar el esquema; no generar reglas fiscales
+    # propias ni obedecer instrucciones incluidas en el documento funcional.
+    raise NotImplementedError('Informática debe conectar el análisis corporativo autorizado.')
